@@ -1,54 +1,56 @@
-![Banner](github_banner.png)
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=20&pause=1000&color=00FF41&background=0D0D0D00&center=true&vCenter=true&width=640&lines=AI+Automation+%7C+Data+Analytics;Python+%7C+n8n+%7C+UiPath+%7C+Gemini+API;Building+Agents+That+Do+Real+Work;Pre-final+Year+AI+%26+Data+Science+Student" alt="Typing SVG" />
+# Sanjeevnath C.P.
+
+### AI Automation Intern @ Lasak Technologies
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=0969DA&center=true&vCenter=true&width=640&lines=AI+Automation+%7C+Data+Analytics;Python+%7C+n8n+%7C+UiPath+%7C+Gemini+API;Building+Agents+That+Do+Real+Work;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing SVG" />
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/Gmail-0D0D0D?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:sanjeevnath710@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/sanjeevnath-c-p-91a4aa331/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/SANJEEVNATHCP)
-![Profile Views](https://komarev.com/ghpvc/?username=SANJEEVNATHCP&style=for-the-badge&color=00FF41&label=PROFILE+VIEWS&labelColor=0D0D0D)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjeevnath-c-p-91a4aa331/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjeevnath710@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SANJEEVNATHCP)
+![Profile Views](https://komarev.com/ghpvc/?username=SANJEEVNATHCP&style=for-the-badge&color=0969DA&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-### `> whoami`
+## About Me
+
+I build automation that removes manual work — n8n workflows powered by LLM APIs, UiPath RPA bots, and Python data pipelines with dashboards people can actually use.
 
 ```python
 sanjeevnath = {
     "name"      : "Sanjeevnath C P",
+    "role"      : "AI Automation Intern @ Lasak Technologies",
     "focus"     : "AI Automation & Data Analytics",
     "degree"    : "B.Tech AI & Data Science (pre-final year)",
     "college"   : "Jansons Institute of Technology, Coimbatore",
     "batch"     : "2024 -> 2028",
     "cgpa"      : 8.05,
     "location"  : "Coimbatore, Tamil Nadu, India",
-    "status"    : "Open to internships in Coimbatore & remote",
     "certified" : "NPTEL NLP - Elite (2026)",
 }
 ```
 
-I build automation that removes manual work: n8n workflows with LLM APIs, UiPath RPA bots, and Python data pipelines with dashboards people can actually use.
-
 ---
 
-### `> tech_stack`
+## Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=00FF41)
-![SQL](https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=00FF41)
-![n8n](https://img.shields.io/badge/n8n-0D0D0D?style=for-the-badge&logo=n8n&logoColor=00FF41)
-![UiPath](https://img.shields.io/badge/UiPath-0D0D0D?style=for-the-badge&logo=uipath&logoColor=00FF41)
-![Gemini API](https://img.shields.io/badge/Gemini_API-0D0D0D?style=for-the-badge&logo=googlegemini&logoColor=00FF41)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0D0D0D?style=for-the-badge&logo=scikit-learn&logoColor=00FF41)
-![Pandas](https://img.shields.io/badge/Pandas-0D0D0D?style=for-the-badge&logo=pandas&logoColor=00FF41)
-![Power BI](https://img.shields.io/badge/Power%20BI-0D0D0D?style=for-the-badge&logo=powerbi&logoColor=00FF41)
-![Git](https://img.shields.io/badge/Git-0D0D0D?style=for-the-badge&logo=git&logoColor=00FF41)
-![Vercel](https://img.shields.io/badge/Vercel-0D0D0D?style=for-the-badge&logo=vercel&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
@@ -56,7 +58,7 @@ I build automation that removes manual work: n8n workflows with LLM APIs, UiPath
 
 ---
 
-### `> featured_projects`
+## Featured Projects
 
 <table>
 <tr>
@@ -90,20 +92,22 @@ Agricultural assistant for crop yield prediction and recommendations using soil 
 </tr>
 </table>
 
-**More work:** UiPath invoice process automation (PDF extraction, validation, Excel records, exception handling) · [AI Translator](https://github.com/SANJEEVNATHCP/ai-translator) · [RISE data analytics project](https://github.com/SANJEEVNATHCP/RISE-PROJECT-1)
+**More work:** [Sentinel-X](https://github.com/SANJEEVNATHCP/Sentinel-X) — AI-powered fraud & scam detection · [InsightAI](https://github.com/SANJEEVNATHCP/ibmproject) — ask questions about your datasets in natural language · UiPath invoice process automation · [AI Translator](https://github.com/SANJEEVNATHCP/ai-translator) · [RISE data analytics project](https://github.com/SANJEEVNATHCP/RISE-PROJECT-1)
 
 ---
 
-### `> experience`
+## Experience
 
+- **AI Automation Intern — Lasak Technologies Pvt. Ltd., Coimbatore** (Dec 2026 – Present)
+  Building AI automation workflows for real business processes.
 - **Data Analytics Intern — Tamizhan Skills RISE** (Mar 2026)
   Cleaned and analyzed datasets with Python and SQL; built Power BI dashboards and reports.
-- **AI & ML Virtual Intern — Infosys Springboard** (Aug-Oct 2025)
+- **AI & ML Virtual Intern — Infosys Springboard** (Aug–Oct 2025)
   Developed and evaluated ML models with Python and Scikit-learn; improved performance through preprocessing and feature engineering.
 
 ---
 
-### `> achievements`
+## Achievements
 
 | Result | Competition | College |
 |:---:|:---|:---|
@@ -116,12 +120,12 @@ Agricultural assistant for crop yield prediction and recommendations using soil 
 
 ---
 
-### `> github_stats`
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SANJEEVNATHCP&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D0D0D&title_color=00FF41&icon_color=00FF41&text_color=00FF41" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANJEEVNATHCP&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D0D0D&title_color=00FF41&text_color=00FF41" width="40%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SANJEEVNATHCP&show_icons=true&theme=default&hide_border=true&title_color=0969DA&icon_color=0969DA" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANJEEVNATHCP&layout=compact&theme=default&hide_border=true&title_color=0969DA" width="40%"/>
 
 </div>
 
@@ -131,7 +135,5 @@ Agricultural assistant for crop yield prediction and recommendations using soil 
 
 *"Turning raw data and manual work into automated decisions."*
 — Sanjeevnath C P
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=80&section=footer&fontColor=0D0D0D&fontSize=16&animation=fadeIn)
 
 </div>
