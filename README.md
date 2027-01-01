@@ -10,6 +10,9 @@ AI Automation · Agentic AI · Python · Data Analytics · RPA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjeevnath-c-p-91a4aa331/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SANJEEVNATHCP)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sanjeevnath710/)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/SanjeevnathCP/)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d02dafba4929754d)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjeevnath710@gmail.com)
 
 </div>
@@ -74,7 +77,7 @@ Jansons Institute of Technology, Coimbatore
 
 - 1st Place – Best ML Model, INTRODUX'45, KGiSL Institute of Technology.
 - 1st Place – Prompt Engineering, PROMPTIFY, Tamil Nadu College of Engineering.
-- 2nd Place – Data Visualization, DATA SPECTRUM, Suguna College of Engineering.
+- 1st and 2nd Place – Data Visualization, DATA SPECTRUM, Suguna College of Engineering.
 - 3rd Place – TaxCalm, UDHAYAM'26 Project Expo, KIT College of Engineering.
 - NPTEL Natural Language Processing (NLP) – Elite, 2026.
 
